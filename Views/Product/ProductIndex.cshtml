@@ -1,0 +1,49 @@
+﻿@model IEnumerable<Ecom_Book.Models.Product>;
+@{
+}
+<div class="row p-2 ">
+    <div class="col-10">
+        <h2 class="text-primary">Product</h2>
+    </div>
+    <div class="col-2">
+        <a asp-action="ProductUpsert" class=" btn btn-primary text-white fw-bold">Add New Product</a>
+    </div>
+</div>
+<div class="container border rounded p-3  m-2">
+    <table class="table table-active table-bordered table-hover table-striped ">
+        <thead>
+            <tr>
+                <th>Product ID</th>
+                <th>Title</th>
+                <th>Author Name</th>
+                <th>Language</th>
+                <th>List Price</th>
+                <th>Price</th>
+                <th>Category Name</th>
+                <th>Images</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach(var product in Model)
+            {
+                <tr>
+                    <td>@product.ProductId</td>
+                    <td>@product.Title</td>
+                    <td>@product.Author</td>
+                    <td>@product.Language</td>
+                    <td>@product.ListPrice</td>
+                    <td>@product.Price</td>
+                    <td>@product.Category.CategoryName</td>
+                    <td>
+                        <img src="@product.ImageUrl" alt="img" class="img-thumbnail" style="width:140px; height:90px; object-fit:cover;" />
+                        </td>
+                    <td>
+                        <a asp-action="ProductUpsert" asp-route-id="@product.ProductId" class="btn btn-success">Edit</a>
+                        <a asp-action="ProductDelete" asp-route-id="@product.ProductId" class="btn btn-danger">Delete</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

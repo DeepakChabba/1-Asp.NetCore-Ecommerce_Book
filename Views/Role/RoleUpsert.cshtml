@@ -1,0 +1,33 @@
+﻿@model Ecom_Book.Models.Role;
+
+@{
+}
+<form method="post">
+    <div class="text-primary">
+        <h2 >New Role</h2>
+    </div>
+    <div asp-validation-summary="ModelOnly" ></div>
+    <div class=" container border p-2 m-2">
+        <div class=" row form-group p-2 m-2">
+            <div class="col-4">
+                <label asp-for="RoleName" ></label>
+            </div>
+            <div class="col-8">
+                <input asp-for="RoleName" class="form-control"/>
+                <span asp-validation-for="RoleName" class="text-danger"></span>
+            </div>
+        </div>
+        <div class="row form-group p-2 m-2">
+            <div class="col-4 offset-4">
+                <button type="submit" class="btn btn-success form-control">Save</button>
+            </div>
+            <div class="col-4">
+                <a asp-action="RoleIndex" class="btn btn-info form-control">Back To Roles</a>
+            </div>
+        </div>
+    </div>
+</form>
+
+@section Scripts{
+    <partial name="_ValidationScriptsPartial"></partial>
+}

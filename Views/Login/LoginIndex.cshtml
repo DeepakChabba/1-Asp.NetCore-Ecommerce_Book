@@ -1,0 +1,46 @@
+﻿@model Ecom_Book.Models.Authentication.Login;
+@{
+}
+<form method="post">
+    <div class="text-primary">
+        <h2>Login</h2>
+    </div>
+    <div class="container border p-4 m-2 rounded">  
+        <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+        <div class="row form-group p-2 m-2">
+            <div class="col-4">
+                <label asp-for="EmailId"></label>
+            </div>
+            <div class="col-6">
+                <input asp-for="EmailId" class="form-control" />
+                <span asp-validation-for="EmailId" class="text-danger"></span>
+            </div>
+        </div>
+        <div class="row form-group p-2 m-2">
+            <div class="col-4">
+                <label asp-for="Password"></label>
+            </div>
+            <div class="col-4">
+                <input asp-for="Password" type="password" id="LoginPassword"class="form-control" />
+                <span asp-validation-for="Password" class="text-danger"></span>
+            </div>
+            <div class="col-2">
+                <input type="checkbox" onclick="document.getElementById('LoginPassword').type= this.checked? 'text':'password'" class="form-check-input "> Show Password</input>
+               
+            </div>
+        </div>
+        <div class="row form-group p-2 m-2">
+            <div class="col-6 offset-4">
+                <input type="submit" value="Login" class="btn btn-primary form-control text-white fw-bold" />
+            </div>
+        </div>
+        <div class="row form-group p-2 m-2">
+            <div class="col-2 offset-4">
+                <p>If dont have an Account</p>
+            </div>
+            <div class="col-4">
+                <a  asp-controller="Register" asp-action="RegisterIndex" class="btn btn-info form-control">Register</a>
+            </div>
+        </div>
+    </div>
+</form>

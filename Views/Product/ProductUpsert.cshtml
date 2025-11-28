@@ -1,0 +1,171 @@
+﻿@model Ecom_Book.Models.Product
+
+<form asp-action="ProductUpsert" method="post" enctype="multipart/form-data">
+    <div class="text-priamry">
+        <h2>Add Product</h2>
+    </div>
+    <div asp-validation-summary="ModelOnly"></div>
+    <div class="container rounded border">
+        <input type="hidden" asp-for="ProductId" />
+        <!-- Title -->
+        <div class="row form-group p-2 m-2">
+            <div class="col-4">
+                <label asp-for="Title"></label>
+            </div>
+            <div class="col-7">
+                <input asp-for="Title" class="form-control" />
+                <span asp-validation-for="Title" class="text-danger"></span>
+            </div>
+        </div>
+
+        <!-- Author -->
+        <div class="row form-group p-2 m-2">
+            <div class="col-4">
+                <label asp-for="Author"></label>
+            </div>
+            <div class="col-7">
+                <input asp-for="Author" class="form-control" />
+                <span asp-validation-for="Author" class="text-danger"></span>
+            </div>
+        </div>
+
+        <!-- Language -->
+        <div class="row form-group p-2 m-2">
+            <div class="col-4">
+                <label asp-for="Language"></label>
+            </div>
+            <div class="col-7">
+                <input asp-for="Language" class="form-control" />
+                <span asp-validation-for="Language" class="text-danger"></span>
+            </div>
+        </div>
+
+        <!-- ListPrice -->
+        <div class="row form-group p-2 m-2">
+            <div class="col-4">
+                <label asp-for="ListPrice"></label>
+            </div>
+            <div class="col-7">
+                <input asp-for="ListPrice" class="form-control" />
+                <span asp-validation-for="ListPrice" class="text-danger"></span>
+            </div>
+        </div>
+
+        <!-- Price -->
+        <div class="row form-group p-2 m-2">
+            <div class="col-4">
+                <label asp-for="Price"></label>
+            </div>
+            <div class="col-7">
+                <input asp-for="Price" class="form-control" />
+                <span asp-validation-for="Price" class="text-danger"></span>
+            </div>
+        </div>
+
+        <!-- Category -->
+        <div class="row form-group p-2 m-2">
+            <div class="col-4">
+                <label asp-for="CategoryId"></label>
+            </div>
+            <div class="col-7">
+                <select asp-for="CategoryId" asp-items="Model.CategoryList" class="form-control">
+                    <option value="">Select Category</option>
+                </select>
+                <span asp-validation-for="CategoryId" class="text-danger"></span>
+            </div>
+        </div>
+
+        <!-- Image Upload -->
+        @* <div class="row form-group p-2 m-2">  
+             <div class="col-4">  
+                  <label asp-for="ImageUrl"></label>  
+              </div> 
+              <div class="col-7">  
+                  <input type="file" asp-for=ImageUrl name="imageFile" class="form-control" accept="image/*" />  
+         @if (!string.IsNullOrEmpty(Model.ImageUrl)) 
+         { 
+             <img src="@Model.ImageUrl" alt="Product Image" width="150" height="150" class="mt-2" /> 
+         } 
+                  <span asp-validation-for="ImageUrl" class="text-danger"></span>  
+              </div>  
+          </div> *@ 
+
+
+          <div class="row form-group p-2 m-2">
+            <div class=" col-4">
+                <label asp-for="ImageUrl"></label>
+            </div>
+            <div class="col-4">
+                <input type="file" name="imageFile" class="form-control" accept="image/*" />
+            </div>
+              <div class="col-3 p-1 rounded">
+
+                @if (!string.IsNullOrEmpty(Model.ImageUrl))
+                {
+                    <div class="mb-2">
+                        <img src="@Model.ImageUrl" alt="Product Image" width="150" height="150" />
+                    </div>
+                }
+              </div>
+            
+            <input type="hidden" asp-for="ImageUrl" />
+
+            <!-- New upload field -->
+            
+            </div>
+          </div>
+        <!-- Buttons -->
+        <div class="row form-group p-2 m-2">
+            <div class="col-3 offset-4">
+                <button type="submit" class="btn btn-success form-control">Save</button>
+            </div>
+            <div class="col-4">
+                <a asp-action="ProductIndex" class="btn btn-info form-control">Back To Product</a>
+            </div>
+        </div>
+    </div>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial"></partial>
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

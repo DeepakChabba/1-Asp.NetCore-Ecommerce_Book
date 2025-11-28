@@ -1,0 +1,377 @@
+{
+  "Files": [
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\Ecom_Book.bundle.scp.css",
+      "PackagePath": "staticwebassets\\Ecom_Book.eqn1iso7rs.bundle.scp.css"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\images\\logo\\navlogo.png",
+      "PackagePath": "staticwebassets\\images\\logo\\navlogo.png"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\images\\products\\035e760c-5268-4f0e-8f65-6c0feacbcf21.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\035e760c-5268-4f0e-8f65-6c0feacbcf21.jpg"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\images\\products\\06f0be2a-37a8-453c-ae20-4e4c5824ab92.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\06f0be2a-37a8-453c-ae20-4e4c5824ab92.jpg"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\images\\products\\180e66c2-9b58-4833-b468-f68f8075e010.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\180e66c2-9b58-4833-b468-f68f8075e010.jpg"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\images\\products\\276fc190-2c97-4fa1-95cd-ad23093177af.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\276fc190-2c97-4fa1-95cd-ad23093177af.jpg"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\images\\products\\3db11020-c379-45f1-b0e1-2c21a4eba2ce.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\3db11020-c379-45f1-b0e1-2c21a4eba2ce.jpg"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\images\\products\\40218135-df75-4827-bbc3-6bcc9aca3826.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\40218135-df75-4827-bbc3-6bcc9aca3826.jpg"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\images\\products\\56ac689d-f544-4526-b236-d2d4122e151f.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\56ac689d-f544-4526-b236-d2d4122e151f.jpg"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\images\\products\\5a1422f0-b02f-4c00-a3ac-e0923baacfda.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\5a1422f0-b02f-4c00-a3ac-e0923baacfda.jpg"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\images\\products\\616fb36c-a535-4c4a-a207-dd613b033d78.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\616fb36c-a535-4c4a-a207-dd613b033d78.jpg"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\images\\products\\68a389db-0a00-4a01-8561-ac817f7c7f3a.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\68a389db-0a00-4a01-8561-ac817f7c7f3a.jpg"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\images\\products\\68d24bef-16ce-4958-959f-a07df068a95c.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\68d24bef-16ce-4958-959f-a07df068a95c.jpg"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\images\\products\\6d630460-ac29-4bda-842f-fdeef74107ce.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\6d630460-ac29-4bda-842f-fdeef74107ce.jpg"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\images\\products\\72d5293f-eeea-4496-8723-6a8eb2e8b450.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\72d5293f-eeea-4496-8723-6a8eb2e8b450.jpg"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\images\\products\\7a2ac4e5-f45a-4019-b531-11835c664628.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\7a2ac4e5-f45a-4019-b531-11835c664628.jpg"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\images\\products\\8959b56a-2707-4d0f-a505-97b7ba5dc073.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\8959b56a-2707-4d0f-a505-97b7ba5dc073.jpg"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\images\\products\\8d063a77-d37f-4c3d-9bbe-b44d1ff0db91.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\8d063a77-d37f-4c3d-9bbe-b44d1ff0db91.jpg"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\images\\products\\aef15703-8893-431f-8645-0782df3bd8ad.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\aef15703-8893-431f-8645-0782df3bd8ad.jpg"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\images\\products\\af154c4e-27a6-4e9e-9e3a-bef34829f9f3.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\af154c4e-27a6-4e9e-9e3a-bef34829f9f3.jpg"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\images\\products\\b24a47b9-b3bb-414c-abcf-91a7f6908d90.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\b24a47b9-b3bb-414c-abcf-91a7f6908d90.jpg"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\images\\products\\b903ccb9-8b50-4095-a365-809da054bc20.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\b903ccb9-8b50-4095-a365-809da054bc20.jpg"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\images\\products\\bfd1c7d5-aa81-46a9-ab1a-f69fe0f78fb3.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\bfd1c7d5-aa81-46a9-ab1a-f69fe0f78fb3.jpg"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\images\\products\\d8bec5cc-a0ab-4a5d-9ec8-7bd6be639f64.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\d8bec5cc-a0ab-4a5d-9ec8-7bd6be639f64.jpg"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\images\\products\\eee91e90-c337-4760-a413-1343a6a10519.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\eee91e90-c337-4760-a413-1343a6a10519.jpg"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\images\\products\\ef1b2e6c-b2ba-4dd5-9b37-8ce0cc117667.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\ef1b2e6c-b2ba-4dd5-9b37-8ce0cc117667.jpg"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\images\\products\\f5336908-a209-4d5f-85b4-33606bd955c4.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\f5336908-a209-4d5f-85b4-33606bd955c4.jpg"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\images\\products\\f600b79b-c7ed-4a4c-91ab-6f0f44475a08.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\f600b79b-c7ed-4a4c-91ab-6f0f44475a08.jpg"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "F:\\Deepak Shamra Intern\\2. Practice Ecom_Book\\Ecom_Book\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.Ecom_Book.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.Ecom_Book.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.Ecom_Book.props",
+      "PackagePath": "build\\Ecom_Book.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.Ecom_Book.props",
+      "PackagePath": "buildMultiTargeting\\Ecom_Book.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.Ecom_Book.props",
+      "PackagePath": "buildTransitive\\Ecom_Book.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

@@ -1,0 +1,14 @@
+﻿@{
+    ViewData["Title"] = "Checkout";
+}
+
+<h2>Checkout</h2>
+
+<form action="/CheckOut/ProcessPayment" method="post">
+    <script src="https://js.stripe.com/v3/"></script>
+    <input name="amount" value="@ViewBag.GrandTotal" />
+
+    <button id="checkout-button" type="submit" class="btn btn-success">
+        Pay with Stripe
+    </button>
+</form>

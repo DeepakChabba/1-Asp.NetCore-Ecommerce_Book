@@ -1,0 +1,81 @@
+﻿@model IEnumerable<Ecom_Book.Models.AddToCart.Cart>
+@{
+    //int grandTotal = 0;
+    //var grandTotal = Model?.Sum(c => (c.cartItem. CartProduct_Price) * c.CartProduct_Quantity) ?? 0;
+    var grandTotal = Model.SelectMany(c => c.cartItem).Sum(i => i.CartProduct_Price * i.CartProduct_Quantity);
+}
+
+<div class="container p-2 m-2">
+    <div class="row">
+        <div class="col-10">
+            <h2 class="text-primary">My Cart</h2>
+        </div>
+    </div>
+    <table class="table table-active table-bordered table-hover table-striped">
+        <thead>
+            <tr>
+                <th>Image</th>
+                <th>Book Title</th>
+                <th>Language</th>
+                <th>Category</th>
+                <th>Price</th>
+                <th>Quantity</th>
+                <th>Sub Total</th>
+                <th>Actions</th>
+
+            </tr>
+        </thead> 
+        <tbody>
+            @foreach(var cart in Model)
+            {
+                if(cart != null)
+                {
+                    foreach (var item in cart.cartItem)
+                    {
+                        var subTotal = ((item.CartProduct_Price) * item.CartProduct_Quantity);
+                        
+                        <tr>
+                            <td>
+                                <img src="@item.CartProduct_ImageUrl" alt="img" class="img-thumbnail" style="width:140px; height:90px; object-fit:cover;" />
+                            </td>
+                            <td>@item.CartProduct_Title</td>
+                            <td>@item.CartProduct_Language</td>
+                            <td>@item.Category.CategoryName</td>
+                            <td>@item.CartProduct_Price</td>
+                            <td>
+                                <form method="post" asp-action="UpdateQuantity">
+                                    <input type="hidden" name="bookId" value="@item.Product_Id" />
+                                    <input  type ="hidden" name="cartId" value="@item.CartId"/>
+                                    <input type="number" name="bookQty" value="@item.CartProduct_Quantity" min="1" onchange="this.form.submit()" />
+                                </form>
+                            </td>
+                            <td>
+                                <p> Rs. @subTotal </p>
+                            </td>
+                            <td>
+                                <a asp-action="DeleteCartItem" asp-route-id="@item.Product_Id" class="btn btn-danger">Remove</a>
+                                
+                            </td>
+
+                        </tr>
+                    }
+                }
+            }
+
+            
+            
+        </tbody>
+        
+    </table>
+    <!-- ✅ Grand Total Section -->
+    <div class="row form-group">
+        <div class="col-2 offset-8 text-center">
+            <h4 class="form-control"><strong>Grand Total: Rs. @grandTotal</strong></h4>
+        </div>
+        <div class="col-2  ">
+            <a asp-controller="CheckOut" asp-action="CheckOutIndex" asp-route-grandTotal="@grandTotal" class="btn btn-info form-control fw-bold  ">Pay</a>
+        </div>
+        
+    </div>
+    
+</div>

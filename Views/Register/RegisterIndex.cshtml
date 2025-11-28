@@ -1,0 +1,92 @@
+﻿@model Ecom_Book.Models.Authentication.Register;
+
+@{
+}
+<form method="post">
+    <div class="text-primary">
+       <h2>New User</h2>
+    </div>
+    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+    <div class="container border rounded p-2 m-2">
+        <div class="row form-group p-2 m-2">
+            <div class="col-4">
+                <label asp-for="FirstName"></label>
+            </div>
+            <div class="col-8">
+                <input asp-for="FirstName" class="form-control"/>
+                <span asp-validation-for="FirstName" class="text-danger"></span>
+            </div>
+        </div>
+        <div class="row form-group p-2 m-2">
+            <div class="col-4">
+                <label asp-for="LastName"></label>
+            </div>
+            <div class="col-8">
+                <input asp-for="LastName" class="form-control" />
+            </div>
+        </div>
+        <div class="row form-group p-2 m-2">
+            <div class="col-4">
+                <label asp-for="EmailId"></label>
+            </div>
+            <div class="col-8">
+                <input asp-for="EmailId" class="form-control" />
+                <span asp-validation-for="EmailId" class="text-danger"></span>
+            </div>
+        </div>
+        <div class="row form-group p-2 m-2">
+            <div class="col-4">
+                <label asp-for="PhoneNumber"></label>
+            </div>
+            <div class="col-8">
+                <input asp-for="PhoneNumber" class="form-control" />
+                <span asp-validation-for="PhoneNumber" class="text-danger"></span>
+            </div>
+        </div>
+        <div class="row form-group p-2 m-2">
+            <div class="col-4">
+                <label asp-for="Gender"></label>
+            </div>
+            <div class="col-8">
+                <input type="radio" value="Male" asp-for="Gender" class="form-check-input">Male</input>
+                <input type="radio" value="Female" asp-for="Gender" class="form-check-input ms-lg-2">Female</input >
+                <span asp-validation-for="Gender" class="text-danger"></span>
+            </div>
+        </div>
+        <div class="row form-group p-2 m-2">
+            <div class="col-4">
+                <label asp-for="Password"></label>
+            </div>
+            <div class="col-6">
+                <input asp-for="Password" type="password" id="password" class="form-control" />
+            
+                <span asp-validation-for="Password"  class="text-danger"></span>
+            </div>
+            <div class="col-2">
+                <input type="checkbox" onclick="document.getElementById('password').type=this.checked ? 'text' : 'password' " class="form-check-input m-2">Show Password</input>
+            </div>
+        </div>
+        <div class="row form-group p-2 m-2">
+            <div class="col-4">
+                <label asp-for="ConfirmPassword"></label>
+            </div>
+            <div class="col-6">
+                <input asp-for="ConfirmPassword" type="password" id="confirmPassword" class="form-control" />
+                <span asp-validation-for="ConfirmPassword" class="text-danger"></span>
+            </div>
+            <div class="col-2">
+                <input type="checkbox" onclick="document.getElementById('confirmPassword').type= this.checked? 'text':'password' " class="form-check-input m-2">Show Password</input >
+            </div>
+        </div>
+        <div class="row form-group p-2 m-2">
+            <div class="col-8 offset-4">
+                <button type="submit" class="btn btn-success form-control">Save</button>
+            </div>
+        
+        </div>
+    
+    </div>
+</form>
+@section Scripts{
+    <partial name="_ValidationScriptsPartial"></partial>
+}

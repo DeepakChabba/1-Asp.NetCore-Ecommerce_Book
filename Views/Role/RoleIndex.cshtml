@@ -1,0 +1,36 @@
+﻿@model IEnumerable< Ecom_Book.Models.Role>;
+@{
+}
+
+<div class="row p-2 ">
+    <div class="col-10">
+        <h2 class="text-primary">Role</h2>
+    </div>
+    <div class="col-2">
+        <a asp-action="RoleUpsert" class=" btn btn-primary text-white fw-bold">Add New Role</a>
+    </div>
+</div>
+<div class="container border rounded p-3  m-2">
+    <table class="table table-active table-bordered table-hover table-striped ">
+        <thead>
+            <tr>
+                <th>Role ID</th>
+                <th>Name</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var role in Model)
+            {
+                <tr>
+                    <td>@role.Id</td>
+                    <td>@role.RoleName</td>
+                    <td>
+                        <a asp-action="RoleUpsert" asp-route-id="@role.Id" class="btn btn-success">Edit</a>
+                        <a asp-action="RoleDelete" asp-route-id="@role.Id" class="btn btn-danger">Delete</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
